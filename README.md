@@ -342,11 +342,20 @@
 | [Open WebUI](https://github.com/open-webui/open-webui) | رابط کاربری محلی برای مدل‌های AI | ♾️ |
 | [LobeChat](https://lobehub.com/) | رابط مکالمه با پشتیبانی از مدل‌های مختلف | ♾️ |
 
-🔌 API و ابزارهای توسعه‌دهندگان
+## 🔌 API و ابزارهای توسعه‌دهندگان
 
-پلتفرم‌هایی برای استفاده از مدل‌های هوش مصنوعی در پروژه‌ها و نرم‌افزارهای شخصی.
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-APIs-6C5CE7?style=for-the-badge" alt="AI APIs" />
+  <img src="https://img.shields.io/badge/مدل%E2%80%8Cهای_متنوع-Multi--Model-00A884?style=for-the-badge" alt="Multi-model" />
+  <img src="https://img.shields.io/badge/ابزار_توسعه-SDK-1976D2?style=for-the-badge" alt="Developer tools" />
+</p>
 
-| پلتفرم | توضیحات | وضعیت |
+> 🧭 **برای شروع:** سرویس‌ها را بر اساس نوع دسترسی رایگان‌شان مقایسه کنید؛ سهمیه‌ها و شرایط هر پلن ممکن است تغییر کند.
+
+### 🚀 API و پلتفرم‌های مدل
+
+| پلتفرم | کاربرد | وضعیت |
+| --- | --- | --- |
 | [Google AI Studio](https://aistudio.google.com/) | آزمایش مدل‌های Gemini و دسترسی API | 🟢 |
 | [GroqCloud](https://console.groq.com/) | API سریع برای مدل‌های پشتیبانی‌شده | 🟢 |
 | [OpenRouter](https://openrouter.ai/) | دسترسی یکپارچه به مدل‌های مختلف | 🟡 |
@@ -361,11 +370,26 @@
 | [Mistral AI](https://console.mistral.ai/) | API مدل‌های هوش مصنوعی | 🟡 |
 | [OpenAI API](https://platform.openai.com/) | دسترسی برنامه‌نویسی به مدل‌های OpenAI | 🧪 |
 | [Anthropic API](https://console.anthropic.com/) | دسترسی برنامه‌نویسی به مدل‌های Claude | 🧪 |
+
+### 🧰 کیت‌های توسعه
+
+| ابزار | کاربرد | وضعیت |
+| --- | --- | --- |
 | [Vercel AI SDK](https://ai-sdk.dev/) | کیت توسعه متن‌باز اپلیکیشن‌های AI | ♾️ |
 
-🧠 مدل‌های متن‌باز و هوش مصنوعی محلی
+---
 
-مدل‌ها و نرم‌افزارهایی برای اجرای هوش مصنوعی روی کامپیوتر شخصی و کاهش وابستگی به سرویس‌های ابری.
+## 🧠 مدل‌های متن‌باز و هوش مصنوعی محلی
+
+<p align="center">
+  <img src="https://img.shields.io/badge/اجرا_روی_دستگاه-LOCAL-00A884?style=for-the-badge" alt="Run locally" />
+  <img src="https://img.shields.io/badge/میزبانی_شخصی-SELF--HOSTED-1976D2?style=for-the-badge" alt="Self-hosted" />
+  <img src="https://img.shields.io/badge/مدل_و_ابزار-OPEN_SOURCE-6C5CE7?style=for-the-badge" alt="Open source" />
+</p>
+
+> 🔒 **کنترل بیشتر، وابستگی کمتر:** این ابزارها به اجرای مدل روی دستگاه شخصی یا زیرساخت دلخواه کمک می‌کنند.
+
+### 🖥️ ابزارهای اجرای محلی
 
 | ابزار | توضیحات | وضعیت |
 | --- | --- | --- |
@@ -380,9 +404,10 @@
 | [OpenRouter Free Models](https://openrouter.ai/models?max_price=0) | مشاهده مدل‌های رایگان میزبانی‌شده | 🟢 |
 | [Hugging Face Models](https://huggingface.co/models) | دسترسی به هزاران مدل هوش مصنوعی | ♾️ |
 
-مدل‌های محبوب متن‌باز
+### 🧬 مدل‌های محبوب متن‌باز
 
 | مدل | سازنده | کاربرد |
+| --- | --- | --- |
 | [Llama](https://www.llama.com/) | Meta | مدل‌های زبانی عمومی |
 | [Qwen](https://qwen.ai/) | Alibaba | مکالمه، کدنویسی و استدلال |
 | [Gemma](https://ai.google.dev/gemma) | Google | مدل‌های سبک و عمومی |
@@ -394,7 +419,7 @@
 | [FLUX](https://github.com/black-forest-labs/flux) | Black Forest Labs | تولید تصویر |
 | [Wan](https://github.com/Wan-Video) | Alibaba | تولید ویدئو |
 
-نکته: متن‌باز یا دارای وزن‌های قابل دانلود بودن یک مدل لزوماً به معنای مجوز استفاده تجاری نامحدود نیست. مجوز هر مدل را بررسی کنید.
+> ⚖️ **یادآوری مجوز:** متن‌باز یا قابل‌دانلود بودن وزن‌های یک مدل لزوماً به معنی مجوز استفاده تجاری نامحدود نیست؛ پیش از استفاده، مجوز همان مدل را بررسی کنید.
 
 📈 تحلیل داده
 
